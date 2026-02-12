@@ -1,4 +1,4 @@
-# Machine Learning Final Project
+# Machine Learning Project
 
 ## Project Overview
 
